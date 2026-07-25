@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sathindu Sathsara — Software Engineer Portfolio</title>
+<meta name="description" content="Portfolio of Sathindu Sathsara, a Software Engineering undergraduate at SLTC Research University." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Scroll progress -->
+<div id="scroll-progress"></div>
+
+<!-- Particle bg -->
+<canvas id="particles"></canvas>
+
+<!-- Mouse glow -->
+<div id="mouse-glow"></div>
+
+<!-- Navbar -->
+<nav id="navbar">
+  <div class="nav-container">
+    <a href="#home" class="logo"><span class="grad">&lt;</span>Sathindu<span class="grad">/&gt;</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <div class="hero-inner">
+    <div class="hero-copy reveal">
+      <p class="tag"><span class="dot"></span> Available for internships & freelance</p>
+      <h1>Hi, I'm <span class="grad">Sathindu Sathsara</span></h1>
+      <h2 class="typing-wrap">I'm a <span id="typing"></span><span class="caret">|</span></h2>
+      <p class="lede">Passionate Software Engineering Undergraduate building reliable, scalable, and user-friendly web applications and software solutions.</p>
+      <div class="cta-row">
+        <a href="#projects" class="btn btn-primary">
+            <i class="fa-solid fa-code"></i>
+            View Projects
+        </a>
+        <a href="sathii CV.pdf" class="btn btn-secondary" download>
+            <i class="fa-solid fa-download"></i>
+            Download CV
+        </a>
+        <a href="#contact" class="btn btn-ghost">
+            <i class="fa-solid fa-envelope"></i>
+            Contact Me
+        </a>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="orb"></div>
+      <div class="avatar-wrap">
+        <div class="ring"></div>
+        <div class="avatar">
+          <img src="sathii.png" alt="Sathindu Sathsara">
+        </div>
+      </div>
+      <!-- Animated Floating Icons -->
+      <div class="float-icons">
+        <span style="--d:0s"><i class="fa-brands fa-java"></i></span>
+        <span style="--d:.6s"><i class="fa-brands fa-python"></i></span>
+        <span style="--d:1.2s">SQL</span>
+        <span style="--d:1.8s"><i class="fa-brands fa-js"></i></span>
+        <span style="--d:2.4s"><i class="fa-brands fa-git-alt"></i></span>
+        <span style="--d:3s"><i class="fa-solid fa-database"></i></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">About Me</p>
+    <h2>Data-driven. Curious. <span class="grad">Relentless.</span></h2>
+  </div>
+  <div class="about-grid">
+    <div class="about-copy reveal">
+      <p>
+        Hello! I'm <strong>Sathindu Sathsara</strong>, a Software Engineering undergraduate at <strong>SLTC Research University</strong> based in Galle, Sri Lanka.
+      </p>
+      <p>
+        I am passionate about developing reliable, efficient, and user-friendly software solutions. My interests include Java development, full-stack web development, database systems, and object-oriented programming.
+      </p>
+      <p>
+        I enjoy learning new technologies, working on real-world projects, and constantly refining my problem-solving skills to build scalable software that makes an impact.
+      </p>
+      <ul class="chips">
+        <li>B.Sc. Software Engineering — SLTC</li>
+        <li>Full-Stack Development</li>
+        <li>Java & Database Systems</li>
+      </ul>
+    </div>
+
+    <div class="about-stats reveal">
+      <div class="stat-card">
+        <i class="fa-solid fa-graduation-cap grad-icon"></i>
+        <div>
+          <h4>Education</h4>
+          <p>Undergraduate at SLTC Research University</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fa-solid fa-location-dot grad-icon"></i>
+        <div>
+          <h4>Location</h4>
+          <p>Galle, Sri Lanka</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fa-solid fa-code-branch grad-icon"></i>
+        <div>
+          <h4>Focus Areas</h4>
+          <p>OOP, Full-Stack Web, Databases & REST APIs</p>
+        </div>
+      </div>
+      <div class="stat-card">
+        <i class="fa-solid fa-rocket grad-icon"></i>
+        <div>
+          <h4>Mindset</h4>
+          <p>Continuous Learner & Clean Code Advocate</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Skills</p>
+    <h2>My <span class="grad">Toolbox</span></h2>
+  </div>
+  <div class="skills-grid">
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-code"></i><h3>Programming</h3></div>
+      <div class="bar"><span>Java</span><em style="width: 90%;"></em></div>
+      <div class="bar"><span>Python</span><em style="width: 85%;"></em></div>
+      <div class="bar"><span>JavaScript</span><em style="width: 80%;"></em></div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-laptop-code"></i><h3>Web Development</h3></div>
+      <div class="bar"><span>HTML5 / CSS3</span><em style="width: 95%;"></em></div>
+      <div class="bar"><span>Bootstrap / Tailwind</span><em style="width: 85%;"></em></div>
+      <div class="bar"><span>PHP / Node.js</span><em style="width: 75%;"></em></div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-database"></i><h3>Databases</h3></div>
+      <div class="bar"><span>MySQL</span><em style="width: 88%;"></em></div>
+      <div class="bar"><span>PostgreSQL</span><em style="width: 80%;"></em></div>
+      <div class="bar"><span>MongoDB</span><em style="width: 70%;"></em></div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-layer-group"></i><h3>Software Concepts</h3></div>
+      <div class="bar"><span>OOP Principles</span><em style="width: 92%;"></em></div>
+      <div class="bar"><span>Data Structures</span><em style="width: 85%;"></em></div>
+      <div class="bar"><span>System Design</span><em style="width: 75%;"></em></div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-toolbox"></i><h3>Tools & DevOps</h3></div>
+      <div class="bar"><span>Git & GitHub</span><em style="width: 90%;"></em></div>
+      <div class="bar"><span>VS Code / IntelliJ</span><em style="width: 95%;"></em></div>
+      <div class="bar"><span>Postman</span><em style="width: 85%;"></em></div>
+    </div>
+    <div class="skill-card reveal">
+      <div class="skill-head"><i class="fa-solid fa-gears"></i><h3>Other Skills</h3></div>
+      <div class="bar"><span>REST APIs</span><em style="width: 85%;"></em></div>
+      <div class="bar"><span>Agile / Scrum</span><em style="width: 80%;"></em></div>
+      <div class="bar"><span>Problem Solving</span><em style="width: 90%;"></em></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Projects</p>
+    <h2>Selected <span class="grad">Work</span></h2>
+  </div>
+  <div class="projects-grid">
+    <article class="project reveal">
+      <div class="p-img" style="background:linear-gradient(135deg,#0f2554,#00d4ff)"><i class="fa-solid fa-globe"></i></div>
+      <h3>Full-Stack Web App</h3>
+      <p>Responsive web application with user authentication and database management.</p>
+      <div class="tech"><span>HTML/CSS</span><span>JavaScript</span><span>MySQL</span></div>
+      <div class="p-cta"><a href="https://github.com/sathindusathsara-22" target="_blank" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="btn btn-primary sm">Live <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    </article>
+    <article class="project reveal">
+      <div class="p-img" style="background:linear-gradient(135deg,#1a2a6c,#4f8cff)"><i class="fa-brands fa-java"></i></div>
+      <h3>Java Desktop Application</h3>
+      <p>Object-oriented management system built with Swing/JavaFX and SQL database.</p>
+      <div class="tech"><span>Java</span><span>OOP</span><span>MySQL</span></div>
+      <div class="p-cta"><a href="https://github.com/sathindusathsara-22" target="_blank" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="btn btn-primary sm">Live <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    </article>
+    <article class="project reveal">
+      <div class="p-img" style="background:linear-gradient(135deg,#003973,#00d4ff)"><i class="fa-solid fa-database"></i></div>
+      <h3>Database Management System</h3>
+      <p>Relational database architecture designed for optimized queries and data storage.</p>
+      <div class="tech"><span>SQL</span><span>ER Diagramming</span><span>PostgreSQL</span></div>
+      <div class="p-cta"><a href="https://github.com/sathindusathsara-22" target="_blank" class="btn btn-ghost sm"><i class="fa-brands fa-github"></i> GitHub</a><a href="#" class="btn btn-primary sm">Live <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+    </article>
+  </div>
+</section>
+
+<!-- ACADEMIC & CERTIFICATIONS SECTION -->
+<section id="experience" class="section academic-section">
+  <div class="section-head reveal">
+    <p class="eyebrow"><i class="fa-solid fa-graduation-cap"></i> Academic & Qualifications</p>
+    <h2>My Learning <span class="grad">Journey</span></h2>
+  </div>
+
+  <div class="academic-grid reveal">
+    <!-- Left Column: Education Timeline -->
+    <div class="academic-col">
+      <h3 class="col-title">
+        <span class="icon-wrap"><i class="fa-solid fa-user-graduate"></i></span>
+        Education Journey
+      </h3>
+      
+      <div class="timeline-wrapper">
+        <div class="timeline-card">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <span class="badge time-badge">2023 - Present</span>
+            <span class="badge status-badge active">In Progress</span>
+          </div>
+          <h4>B.Sc. (Hons) in Software Engineering</h4>
+          <p class="institution"><i class="fa-solid fa-university"></i> SLTC Research University</p>
+          <p class="card-desc">
+            Focusing on Object-Oriented Programming (Java), Full-Stack Web Development, Data Structures, System Architecture, and Database Management Systems.
+          </p>
+        </div>
+
+        <div class="timeline-card">
+          <div class="card-glow"></div>
+          <div class="card-header">
+            <span class="badge time-badge">2020 - 2022</span>
+            <span class="badge status-badge completed">Completed</span>
+          </div>
+          <h4>G.C.E. Advanced Level</h4>
+          <p class="institution"><i class="fa-solid fa-school"></i> Physical Science Stream</p>
+          <p class="card-desc">
+            Developed strong analytical, problem-solving, and mathematical foundation essential for Software Engineering concepts.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Column: Certifications Grid -->
+    <div class="academic-col">
+      <h3 class="col-title">
+        <span class="icon-wrap"><i class="fa-solid fa-certificate"></i></span>
+        Certifications & Courses
+      </h3>
+      
+      <div class="cert-wrapper">
+        <div class="cert-box">
+          <div class="cert-icon-bg java"><i class="fa-brands fa-java"></i></div>
+          <div class="cert-details">
+            <span class="cert-tag">Self-Paced / Online</span>
+            <h4>Java Object-Oriented Programming</h4>
+            <p>Solid foundation in OOP concepts, Data Structures, and Enterprise Java basics.</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div class="cert-icon-bg web"><i class="fa-solid fa-code"></i></div>
+          <div class="cert-details">
+            <span class="cert-tag">Interactive Learning</span>
+            <h4>Full-Stack Web Development</h4>
+            <p>Hands-on experience with HTML5, CSS3, JavaScript, PHP, and RESTful APIs.</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div class="cert-icon-bg db"><i class="fa-solid fa-database"></i></div>
+          <div class="cert-details">
+            <span class="cert-tag">Academic & Projects</span>
+            <h4>SQL & Database Architecture</h4>
+            <p>Database design, ER diagramming, SQL queries, and normalization (MySQL & PostgreSQL).</p>
+          </div>
+        </div>
+
+        <div class="cert-box">
+          <div class="cert-icon-bg git"><i class="fa-brands fa-git-alt"></i></div>
+          <div class="cert-details">
+            <span class="cert-tag">GitHub Practice</span>
+            <h4>Git & Version Control</h4>
+            <p>Branching strategies, collaborative workflows, and code repository management.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+  <div class="section-head reveal">
+    <p class="eyebrow">Contact</p>
+    <h2>Let's build <span class="grad">something</span></h2>
+  </div>
+  <div class="contact-grid">
+    <form class="contact-form reveal" onsubmit="event.preventDefault(); this.querySelector('button').innerText='Sent ✓';">
+      <label>Name<input required type="text" placeholder="Your name" /></label>
+      <label>Email<input required type="email" placeholder="you@email.com" /></label>
+      <label>Message<textarea required rows="5" placeholder="Tell me about your project..."></textarea></label>
+      <button class="btn btn-primary" type="submit">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+    </form>
+    <div class="contact-info reveal">
+      <a href="mailto:sathindusathsara1217@gmail.com" target="_blank">
+        <i class="fa-solid fa-envelope"></i>
+        <div><span>Email</span><strong>sathindusathsara1217@gmail.com</strong></div>
+      </a>
+      <!-- Updated LinkedIn Link -->
+      <a href="https://www.linkedin.com/in/sathindu-sathsara-099175414?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">
+        <i class="fa-brands fa-linkedin"></i>
+        <div><span>LinkedIn</span><strong>/in/sathindu-sathsara</strong></div>
+      </a>
+      <a href="https://github.com/sathindusathsara-22" target="_blank">
+        <i class="fa-brands fa-github"></i>
+        <div><span>GitHub</span><strong>@sathindusathsara-22</strong></div>
+      </a>
+      <a href="#">
+        <i class="fa-solid fa-location-dot"></i>
+        <div><span>Location</span><strong>Galle, Sri Lanka</strong></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="foot-grid">
+    <div>
+      <a href="#home" class="logo"><span class="grad">&lt;</span>Sathindu<span class="grad">/&gt;</span></a>
+      <p>Software Engineering Undergraduate crafting reliable & intelligent digital experiences.</p>
+    </div>
+    <div>
+      <h5>Explore</h5>
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a>
+    </div>
+    <div>
+      <h5>Social</h5>
+      <div class="socials">
+        <a href="https://github.com/sathindusathsara-22" target="_blank"><i class="fa-brands fa-github"></i></a>
+        <!-- Updated LinkedIn Link -->
+        <a href="https://www.linkedin.com/feed/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:sathindusathsara1217@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© <span id="year"></span> Sathindu Sathsara. All rights reserved.</span>
+    <span>Built with <i class="fa-solid fa-heart" style="color:#4f8cff"></i> Passion</span>
+  </div>
+</footer>
+
+<button id="to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Chatbot Widget -->
+<button id="chatbot-toggle-btn" class="chatbot-btn" aria-label="Open Chatbot">
+  <i class="fa-solid fa-comments"></i>
+</button>
+
+<div id="chatbot-window" class="chatbot-container hidden">
+  <div class="chatbot-header">
+    <div class="chatbot-title">
+      <i class="fa-solid fa-robot"></i>
+      <span>AI Assistant</span>
+    </div>
+    <button id="chatbot-close-btn">&times;</button>
+  </div>
+  <div id="chatbot-messages" class="chatbot-messages">
+    <div class="message bot">
+      Hi! 👋 I'm Sathindu's AI Assistant. How can I help you today?
+    </div>
+  </div>
+  <div class="chatbot-input-area">
+    <input type="text" id="chatbot-input" placeholder="Ask something..." />
+    <button id="chatbot-send-btn">
+      <i class="fa-solid fa-paper-plane"></i>
+    </button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
